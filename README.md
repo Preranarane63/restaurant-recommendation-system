@@ -2,14 +2,6 @@
 
 > **A Content-Based Restaurant Recommendation Engine built with Flask, Machine Learning, and Modern Web Technologies**
 
----
-
-## ✨ Project Status: **COMPLETE & RUNNING** 🚀
-
-The application is **currently running** at **http://127.0.0.1:5000**
-
----
-
 ## 📖 Documentation Files
 
 This project includes comprehensive documentation:
@@ -105,7 +97,6 @@ Restaurant-Recommender-main/
 ├── Documentation/              # This is here!
 │   ├── README.md               # You are here
 │   ├── QUICK_START.md
-│   ├── PROJECT_SUMMARY.md
 │   ├── FILE_STRUCTURE.md
 │   └── DATA_OVERVIEW.md
 │
